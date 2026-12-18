@@ -56,7 +56,7 @@ jobs:
           command: pages deploy dist --project-name=merkleye-website --branch=pr-${{ github.event.pull_request.number }}
 
       - name: Comment preview link on PR
-        uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88 # v3.0.5
+        uses: marocchino/sticky-pull-request-comment@c3e6139e1aa911ef0265c0fbefdcf036f68acdfe # v4.0.2
         with:
           header: pr-preview
           message: |
@@ -93,7 +93,7 @@ jobs:
       - name: Run Lighthouse CI (dark theme)
         id: lighthouse-dark
         continue-on-error: true
-        uses: treosh/lighthouse-ci-action@3e7e23fb74242897f95c0ba9cabad3d0227b9b18 # 12.6.2
+        uses: treosh/lighthouse-ci-action@f7fbad214a576787230bb9581f4137bc3cbef008 # 13.9.0
         env:
           LHCI_THEME: dark
         with:
@@ -105,7 +105,7 @@ jobs:
       - name: Run Lighthouse CI (light theme)
         id: lighthouse-light
         continue-on-error: true
-        uses: treosh/lighthouse-ci-action@3e7e23fb74242897f95c0ba9cabad3d0227b9b18 # 12.6.2
+        uses: treosh/lighthouse-ci-action@f7fbad214a576787230bb9581f4137bc3cbef008 # 13.9.0
         env:
           LHCI_THEME: light
         with:
@@ -170,7 +170,7 @@ jobs:
 
       - name: Comment Lighthouse results on PR
         if: always()
-        uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88 # v3.0.5
+        uses: marocchino/sticky-pull-request-comment@c3e6139e1aa911ef0265c0fbefdcf036f68acdfe # v4.0.2
         with:
           header: lighthouse
           message: |
