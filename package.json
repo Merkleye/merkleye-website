@@ -18,20 +18,20 @@
   },
   "dependencies": {
     "@merkleye/design-tokens": "^1.1.0",
-    "astro": "^7.2.4"
+    "astro": "^7.5.3"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.4",
-    "@tailwindcss/vite": "^4.1.6",
+    "@astrojs/check": "^0.9.12",
+    "@tailwindcss/vite": "^4.3.5",
     "@types/jsdom": "^30.0.0",
-    "@types/node": "^26.4.0",
-    "@vitest/coverage-v8": "^5.0.0",
+    "@types/node": "^26.6.12",
+    "@vitest/coverage-v8": "^5.1.2",
     "husky": "^9.1.7",
-    "jsdom": "^30.0.1",
-    "puppeteer-core": "^25.9.0",
-    "tailwindcss": "^4.1.6",
+    "jsdom": "^31.3.0",
+    "puppeteer-core": "^26.3.0",
+    "tailwindcss": "^4.3.5",
     "typescript": "^6.0.0",
-    "vitest": "^5.0.0",
-    "wrangler": "^4.125.0"
+    "vitest": "^5.1.2",
+    "wrangler": "^4.177.0"
   }
 }
